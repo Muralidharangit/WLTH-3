@@ -1,0 +1,1137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SPORTSBET – E-Sports & Casino Betting Portal</title>
+    <meta name="description" content="Premium E-Sports and Online Casino betting portal. Track live matches, bet on your favorite teams, and play classic casino crash games.">
+    
+    <!-- CDNs: Bootstrap Grid, FontAwesome, Swiper, Chart.js -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap-grid.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+    
+    <!-- Custom Style -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <div class="app-wrapper">
+        
+        <!-- ==========================================
+             LEFT SIDEBAR (Navigation & Gaming Leagues)
+             ========================================== -->
+        <aside class="left-sidebar" id="left-sidebar">
+            <div class="brand-section">
+                <a href="#" class="brand-logo">
+                    <i class="fa-solid fa-gamepad"></i> SPORTS<span>BET</span>
+                </a>
+                <button class="sidebar-close-btn" id="sidebar-close"><i class="fa-solid fa-xmark"></i></button>
+            </div>
+
+            <!-- Mini Live Match Tracker Widget -->
+            <div class="sidebar-live-match">
+                <div class="match-header">
+                    <span>Premier League</span>
+                    <span class="live-indicator">● LIVE</span>
+                </div>
+                <div class="match-teams">
+                    <div class="match-team-row">
+                        <span>Arsenal FC</span>
+                        <span class="match-score">2</span>
+                    </div>
+                    <div class="match-team-row">
+                        <span>Manchester Utd</span>
+                        <span class="match-score">1</span>
+                    </div>
+                </div>
+                <div class="match-meta">84' Min</div>
+            </div>
+
+            <!-- Vertical Regional Leagues Menu -->
+            <nav class="sidebar-menu">
+                <div class="menu-title">Regional Gaming Leagues</div>
+                
+                <li class="menu-item active">
+                    <a href="#">
+                        <span class="menu-icon">🏆</span>
+                        <span>ESL Pro League</span>
+                        <span style="margin-left: auto;">🇪🇺</span>
+                    </a>
+                </li>
+                <li class="menu-item">
+                    <a href="#">
+                        <span class="menu-icon">🔫</span>
+                        <span>NA CDL Arena</span>
+                        <span style="margin-left: auto;">🇺🇸</span>
+                    </a>
+                </li>
+                <li class="menu-item">
+                    <a href="#">
+                        <span class="menu-icon">⚔️</span>
+                        <span>LCK Champions</span>
+                        <span style="margin-left: auto;">🇰🇷</span>
+                    </a>
+                </li>
+                <li class="menu-item">
+                    <a href="#">
+                        <span class="menu-icon">🛡️</span>
+                        <span>BLAST Spring</span>
+                        <span style="margin-left: auto;">🇩🇪</span>
+                    </a>
+                </li>
+                <li class="menu-item">
+                    <a href="#">
+                        <span class="menu-icon">🏎️</span>
+                        <span>F1 Grand Prix</span>
+                        <span style="margin-left: auto;">🇬🇧</span>
+                    </a>
+                </li>
+                
+                <div class="menu-title">Main Lobby</div>
+                <li class="menu-item">
+                    <a href="#">
+                        <span class="menu-icon"><i class="fa-solid fa-circle-play"></i></span>
+                        <span>Casino Lobby</span>
+                    </a>
+                </li>
+                <li class="menu-item">
+                    <a href="#">
+                        <span class="menu-icon"><i class="fa-solid fa-cube"></i></span>
+                        <span>Crash Games</span>
+                    </a>
+                </li>
+                <li class="menu-item">
+                    <a href="#">
+                        <span class="menu-icon"><i class="fa-solid fa-gift"></i></span>
+                        <span>Promotions</span>
+                    </a>
+                </li>
+                <li class="menu-item">
+                    <a href="#">
+                        <span class="menu-icon"><i class="fa-solid fa-crown"></i></span>
+                        <span>VIP Club</span>
+                    </a>
+                </li>
+                <li class="menu-item">
+                    <a href="#">
+                        <span class="menu-icon"><i class="fa-solid fa-wallet"></i></span>
+                        <span>Transactions</span>
+                    </a>
+                </li>
+            </nav>
+        </aside>
+
+        <!-- ==========================================
+             APP CONTENT CONTAINER
+             ========================================== -->
+        <div class="app-content-container">
+            
+            <!-- TOP HEADER -->
+            <header class="top-header">
+                <div class="header-left">
+                    <button class="menu-toggle-btn" id="menu-toggle"><i class="fa-solid fa-bars"></i></button>
+                    
+                    <!-- Quick-Toggle Tabs -->
+                    <div class="nav-tabs">
+                        <button class="tab-btn active">All Sports</button>
+                        <button class="tab-btn">Live Sport</button>
+                       
+                    </div>
+                </div>
+
+                <div class="header-right">
+                    <!-- Wallet balance & deposit CTA -->
+                    <div class="user-wallet">
+                        <span class="wallet-label">Balance</span>
+                        <span class="wallet-balance" id="wallet-balance">$ 5,096.00</span>
+                    </div>
+                    <button class="header-cta-btn"><i class="fa-solid fa-wallet"></i> Deposit</button>
+                </div>
+            </header>
+
+            <div class="content-columns">
+                
+                <!-- ==========================================
+                     MAIN CENTRAL CONTENT AREA (Scrollable)
+                     ========================================== -->
+                <main class="main-feed">
+                    <div class="main-feed-content">
+
+                    <!-- HERO BANNER (CSS Animated Slider) -->
+                    <section class="hero-banner-section">
+                        <div class="hero-banner-track slide-0">
+
+                            <!-- Slide 1: Lucky 6 -->
+                            <div class="hero-banner-slide slide-lucky6">
+                                <div class="hero-banner-content">
+                                    <span class="hero-banner-badge">
+                                        <i class="fa-solid fa-star"></i> Exclusive Promo
+                                    </span>
+                                    <h2 class="hero-banner-title">Lucky 6</h2>
+                                    <p class="hero-banner-sub">Spin the wheel of fortune. Hit 100× multipliers on lucky golden balls — every spin counts!</p>
+                                    <div class="hero-banner-stats">
+                                        <div class="hb-stat"><span class="hb-stat-val">100×</span><span class="hb-stat-lbl">Max Win</span></div>
+                                        <div class="hb-stat"><span class="hb-stat-val">96.5%</span><span class="hb-stat-lbl">RTP</span></div>
+                                        <div class="hb-stat"><span class="hb-stat-val">$1</span><span class="hb-stat-lbl">Min Bet</span></div>
+                                    </div>
+                                    <div class="hero-banner-actions">
+                                        <button class="hb-btn-primary"><i class="fa-solid fa-play"></i> Play Now</button>
+                                        <button class="hb-btn-secondary">Demo</button>
+                                    </div>
+                                </div>
+                                <div class="hero-banner-visual">
+                                    <img src="img/bn11.png" alt="Lucky 6" class="hero-banner-img">
+                                    <div class="hb-glow-ring"></div>
+                                </div>
+                            </div>
+
+                           
+                         
+
+                            <!-- Slide 4: Aviator -->
+                            <div class="hero-banner-slide slide-aviator">
+                                <div class="hero-banner-content">
+                                    <span class="hero-banner-badge badge-aviator">
+                                        <i class="fa-solid fa-plane-up"></i> Provably Fair
+                                    </span>
+                                    <h2 class="hero-banner-title">AVIATOR</h2>
+                                    <p class="hero-banner-sub">Watch the plane soar — the higher it flies, the bigger your win. Cash out at the right moment before it flies away!</p>
+                                    <div class="hero-banner-stats">
+                                        <div class="hb-stat"><span class="hb-stat-val">∞×</span><span class="hb-stat-lbl">Multiplier</span></div>
+                                        <div class="hb-stat"><span class="hb-stat-val">97.0%</span><span class="hb-stat-lbl">RTP</span></div>
+                                        <div class="hb-stat"><span class="hb-stat-val">$0.10</span><span class="hb-stat-lbl">Min Bet</span></div>
+                                    </div>
+                                    <div class="hero-banner-actions">
+                                        <button class="hb-btn-primary hb-btn-aviator"><i class="fa-solid fa-plane-up"></i> Fly & Win Now</button>
+                                        <button class="hb-btn-secondary">Watch Demo</button>
+                                    </div>
+                                </div>
+                                <div class="hero-banner-visual">
+                                    <img src="img/avi.png" alt="Aviator" class="hero-banner-img">
+                                    <div class="hb-glow-ring hb-glow-aviator"></div>
+                                </div>
+                            </div>
+
+                            <!-- Slide 5: Lucky 6 Casino -->
+                            <div class="hero-banner-slide slide-lucky6casino">
+                                <div class="hero-banner-content">
+                                    <span class="hero-banner-badge badge-lucky6c">
+                                        <i class="fa-solid fa-crown"></i> Live Casino
+                                    </span>
+                                    <h2 class="hero-banner-title">LUCKY 6<span style="color:#ffd700;"> CASINO</span></h2>
+                                    <p class="hero-banner-sub">Pick 6 lucky balls from 48 and multiply your fortune! Live draws every 3 minutes — join thousands of winners now.</p>
+                                    <div class="hero-banner-stats">
+                                        <div class="hb-stat"><span class="hb-stat-val">100×</span><span class="hb-stat-lbl">Max Win</span></div>
+                                        <div class="hb-stat"><span class="hb-stat-val">96.5%</span><span class="hb-stat-lbl">RTP</span></div>
+                                        <div class="hb-stat"><span class="hb-stat-val">3 Min</span><span class="hb-stat-lbl">Live Draws</span></div>
+                                    </div>
+                                    <div class="hero-banner-actions">
+                                        <button class="hb-btn-primary hb-btn-lucky6c"><i class="fa-solid fa-dice"></i> Play Live Now</button>
+                                        <button class="hb-btn-secondary">View Rules</button>
+                                    </div>
+                                </div>
+                                <div class="hero-banner-visual">
+                                    <img src="img/bn2.png" alt="Lucky 6 Casino" class="hero-banner-img">
+                                    <div class="hb-glow-ring hb-glow-lucky6c"></div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Dot Indicators -->
+                        <div class="hero-banner-dots">
+                            <button class="hb-dot active" onclick="goBannerSlide(0)"></button>
+                            <button class="hb-dot" onclick="goBannerSlide(1)"></button>
+                            <button class="hb-dot" onclick="goBannerSlide(2)"></button>
+                            <button class="hb-dot" onclick="goBannerSlide(3)"></button>
+                            <button class="hb-dot" onclick="goBannerSlide(4)"></button>
+                        </div>
+
+                        <!-- Arrow Controls -->
+                        <button class="hb-arrow hb-arrow-prev" onclick="prevBannerSlide()"><i class="fa-solid fa-chevron-left"></i></button>
+                        <button class="hb-arrow hb-arrow-next" onclick="nextBannerSlide()"><i class="fa-solid fa-chevron-right"></i></button>
+                    </section>
+
+                    <!-- PROVIDER / GAME TICKER (Enhanced Icon Nav) -->
+                    <section class="provider-ticker-wrapper">
+                        <div class="ticker-sport-tabs">
+                            <button class="ticker-sport-tab active" data-sport="all">
+                                <span class="sport-tab-icon"><i class="fa-solid fa-gamepad"></i></span>
+                                <span class="sport-tab-label">All</span>
+                            </button>
+                            <button class="ticker-sport-tab" data-sport="football">
+                                <span class="sport-tab-icon"><i class="fa-solid fa-futbol"></i></span>
+                                <span class="sport-tab-label">Football</span>
+                            </button>
+                            <button class="ticker-sport-tab" data-sport="basketball">
+                                <span class="sport-tab-icon"><i class="fa-solid fa-basketball"></i></span>
+                                <span class="sport-tab-label">Basketball</span>
+                            </button>
+                            <button class="ticker-sport-tab" data-sport="esports">
+                                <span class="sport-tab-icon"><i class="fa-solid fa-trophy"></i></span>
+                                <span class="sport-tab-label">E-Sports</span>
+                            </button>
+                            <button class="ticker-sport-tab" data-sport="slots">
+                                <span class="sport-tab-icon"><i class="fa-solid fa-bolt"></i></span>
+                                <span class="sport-tab-label">Slots</span>
+                            </button>
+                            <button class="ticker-sport-tab" data-sport="live">
+                                <span class="sport-tab-icon"><i class="fa-solid fa-satellite-dish"></i></span>
+                                <span class="sport-tab-label">Live</span>
+                            </button>
+                            <button class="ticker-sport-tab" data-sport="crash">
+                                <span class="sport-tab-icon"><i class="fa-solid fa-rocket"></i></span>
+                                <span class="sport-tab-label">Crash</span>
+                            </button>
+                            <button class="ticker-sport-tab" data-sport="table">
+                                <span class="sport-tab-icon"><i class="fa-solid fa-chess"></i></span>
+                                <span class="sport-tab-label">Table</span>
+                            </button>
+                            <button class="ticker-sport-tab" data-sport="tv">
+                                <span class="sport-tab-icon"><i class="fa-solid fa-tv"></i></span>
+                                <span class="sport-tab-label">TV Games</span>
+                            </button>
+                            <button class="ticker-sport-tab" data-sport="bingo">
+                                <span class="sport-tab-icon"><i class="fa-solid fa-ticket"></i></span>
+                                <span class="sport-tab-label">Bingo</span>
+                            </button>
+                        </div>
+                        <div class="ticker-auth-stack">
+                            <button class="ticker-auth-btn login" onclick="alert('Login')">Login</button>
+                            <button class="ticker-auth-btn register" onclick="alert('Register')">Register</button>
+                        </div>
+                    </section>
+
+
+                      <!-- POPULAR SECTION (Cover Tiles) -->
+                    <section class="popular-games-section bg-white p-2">
+                        <div class="section-title-row">
+                            <h3 class="section-title"><i class="fa-solid fa-fire" style="color: var(--accent-pink);"></i> Popular Games</h3>
+                            <a href="#" class="section-link">View All Games <i class="fa-solid fa-chevron-right"></i></a>
+                        </div>
+                        <div class="swiper popular-swiper">
+                            <div class="swiper-wrapper">
+                                <!-- Gates of Olympus -->
+                                <div class="swiper-slide">
+                                    <div class="game-cover-card">
+                                        <div class="cover-img-wrapper">
+                                            <img src="img/p1.png" alt="Gates of Olympus">
+                                            <!-- <span class="card-glass-badge hot">HOT</span>
+                                            <span class="card-glass-badge rtp">RTP 96.5%</span> -->
+                                            <div class="cover-overlay">
+                                                <button class="btn-play-game">Play Game</button>
+                                            </div>
+                                        </div>
+                                        <div class="cover-info">
+                                            <div class="cover-title">Gates of Olympus</div>
+                                            <div class="cover-provider">Pragmatic Play</div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <!-- Sweet Bonanza -->
+                                <div class="swiper-slide">
+                                    <div class="game-cover-card">
+                                        <div class="cover-img-wrapper">
+                                            <img src="img/p7.png" alt="Sweet Bonanza">
+                                            <!-- <span class="card-glass-badge promo">PROMO</span>
+                                            <span class="card-glass-badge rtp">RTP 96.6%</span> -->
+                                            <div class="cover-overlay">
+                                                <button class="btn-play-game">Play Game</button>
+                                            </div>
+                                        </div>
+                                        <div class="cover-info">
+                                            <div class="cover-title">Sweet Bonanza</div>
+                                            <div class="cover-provider">Pragmatic Play</div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <!-- Aztec Gold -->
+                                <div class="swiper-slide">
+                                    <div class="game-cover-card">
+                                        <div class="cover-img-wrapper">
+                                            <img src="img/p3.png" alt="Aztec Gold">
+                                            <!-- <span class="card-glass-badge hot">HOT</span>
+                                            <span class="card-glass-badge rtp">RTP 97.2%</span> -->
+                                            <div class="cover-overlay">
+                                                <button class="btn-play-game">Play Game</button>
+                                            </div>
+                                        </div>
+                                        <div class="cover-info">
+                                            <div class="cover-title">Aztec Gold</div>
+                                            <div class="cover-provider">BGaming</div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <!-- Dragon's Fire -->
+                                <div class="swiper-slide">
+                                    <div class="game-cover-card">
+                                        <div class="cover-img-wrapper">
+                                            <img src="img/p4.png" alt="Dragon's Fire">
+                                            <!-- <span class="card-glass-badge new">NEW</span>
+                                            <span class="card-glass-badge rtp">RTP 95.8%</span> -->
+                                            <div class="cover-overlay">
+                                                <button class="btn-play-game">Play Game</button>
+                                            </div>
+                                        </div>
+                                        <div class="cover-info">
+                                            <div class="cover-title">Dragon's Fire</div>
+                                            <div class="cover-provider">Red Tiger</div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <!-- Sugar Rush -->
+                                <div class="swiper-slide">
+                                    <div class="game-cover-card">
+                                        <div class="cover-img-wrapper">
+                                            <img src="img/p5.png" alt="Sugar Rush">
+                                            <!-- <span class="card-glass-badge hot">HOT</span>
+                                            <span class="card-glass-badge rtp">RTP 96.5%</span> -->
+                                            <div class="cover-overlay">
+                                                <button class="btn-play-game">Play Game</button>
+                                            </div>
+                                        </div>
+                                        <div class="cover-info">
+                                            <div class="cover-title">Sugar Rush</div>
+                                            <div class="cover-provider">Pragmatic Play</div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <!-- Fruit Million -->
+                                <div class="swiper-slide">
+                                    <div class="game-cover-card">
+                                        <div class="cover-img-wrapper">
+                                            <img src="img/p8.png" alt="Fruit Million">
+                                            <!-- <span class="card-glass-badge classic">CLASSIC</span>
+                                            <span class="card-glass-badge rtp">RTP 97.0%</span> -->
+                                            <div class="cover-overlay">
+                                                <button class="btn-play-game">Play Game</button>
+                                            </div>
+                                        </div>
+                                        <div class="cover-info">
+                                            <div class="cover-title">Fruit Million</div>
+                                            <div class="cover-provider">BGaming</div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </section>
+
+                    <!-- LIVE BETS SECTION -->
+                    <section class="live-bets-section">
+                        <div class="section-title-row">
+                            <h3 class="section-title">
+                                <span class="live-bets-icon-box"><i class="fa-solid fa-circle-play"></i></span>
+                                Live Bets
+                            </h3>
+                            <a href="#" class="section-link">View All Events <i class="fa-solid fa-chevron-right"></i></a>
+                        </div>
+
+                        <!-- Sport Filter Tabs inside Live Bets -->
+                        <div class="live-bets-sport-tabs">
+                            <button class="lb-sport-tab active"><i class="fa-solid fa-futbol"></i> Football</button>
+                            <button class="lb-sport-tab"><i class="fa-solid fa-basketball"></i> Basketball</button>
+                            <button class="lb-sport-tab"><i class="fa-solid fa-crosshairs"></i> CS2</button>
+                            <button class="lb-sport-tab"><i class="fa-solid fa-shield-halved"></i> LoL</button>
+                            <button class="lb-sport-tab"><i class="fa-solid fa-gun"></i> CoD</button>
+                        </div>
+
+                        <!-- Live Match Cards Swiper + CTA -->
+                        <div class="live-bets-grid">
+                            <!-- Match Card 1 -->
+                            <div class="lb-match-card">
+                                <div class="lb-card-header">
+                                    <div class="lb-league-info">
+                                        <i class="fa-solid fa-futbol lb-league-icon"></i>
+                                        <span>Mexico, Cibacopa</span>
+                                    </div>
+                                    <span class="lb-live-badge">LIVE</span>
+                                </div>
+                                <div class="lb-teams">
+                                    <div class="lb-team-row">
+                                        <div class="lb-team-left">
+                                            <span class="lb-team-avatar" style="background: var(--accent-cyan);">C</span>
+                                            <span class="lb-team-name">Caballeros de Culiacan</span>
+                                        </div>
+                                        <span class="lb-team-score">70</span>
+                                    </div>
+                                    <div class="lb-team-row">
+                                        <div class="lb-team-left">
+                                            <span class="lb-team-avatar" style="background: var(--accent-pink);">A</span>
+                                            <span class="lb-team-name">Astros Jalisco</span>
+                                        </div>
+                                        <span class="lb-team-score lb-winning">83</span>
+                                    </div>
+                                </div>
+                                <div class="lb-match-meta">Winner · Quarter 4</div>
+                                <div class="lb-odds-row">
+                                    <button class="lb-odds-btn odds-bet-btn" data-team="Caballeros" data-match="Caballeros vs Astros" data-odds="2.70">
+                                        <span class="lb-odds-label">1</span>
+                                        <span class="lb-odds-val">2.70</span>
+                                    </button>
+                                    <button class="lb-odds-btn odds-bet-btn" data-team="Draw" data-match="Caballeros vs Astros" data-odds="13.00">
+                                        <span class="lb-odds-label">X</span>
+                                        <span class="lb-odds-val">13.00</span>
+                                    </button>
+                                    <button class="lb-odds-btn odds-bet-btn" data-team="Astros" data-match="Caballeros vs Astros" data-odds="1.61">
+                                        <span class="lb-odds-label">2</span>
+                                        <span class="lb-odds-val">1.61</span>
+                                    </button>
+                                </div>
+                            </div>
+
+                            <!-- Match Card 2 -->
+                            <div class="lb-match-card">
+                                <div class="lb-card-header">
+                                    <div class="lb-league-info">
+                                        <i class="fa-solid fa-futbol lb-league-icon"></i>
+                                        <span>Mexico, Cibacopa</span>
+                                    </div>
+                                    <span class="lb-live-badge">LIVE</span>
+                                </div>
+                                <div class="lb-teams">
+                                    <div class="lb-team-row">
+                                        <div class="lb-team-left">
+                                            <span class="lb-team-avatar" style="background: #6c5ce7;">Z</span>
+                                            <span class="lb-team-name">Zonkis de Tijuana</span>
+                                        </div>
+                                        <span class="lb-team-score lb-winning">85</span>
+                                    </div>
+                                    <div class="lb-team-row">
+                                        <div class="lb-team-left">
+                                            <span class="lb-team-avatar" style="background: var(--accent-pink);">A</span>
+                                            <span class="lb-team-name">Angeles CDMX</span>
+                                        </div>
+                                        <span class="lb-team-score">74</span>
+                                    </div>
+                                </div>
+                                <div class="lb-match-meta">Winner · With Overtime</div>
+                                <div class="lb-odds-row">
+                                    <button class="lb-odds-btn odds-bet-btn" data-team="Zonkis" data-match="Zonkis vs Angeles" data-odds="1.02">
+                                        <span class="lb-odds-label">1</span>
+                                        <span class="lb-odds-val">1.02</span>
+                                    </button>
+                                    <button class="lb-odds-btn odds-bet-btn" data-team="Angeles" data-match="Zonkis vs Angeles" data-odds="9.20">
+                                        <span class="lb-odds-label">2</span>
+                                        <span class="lb-odds-val">9.20</span>
+                                    </button>
+                                </div>
+                            </div>
+
+                            <!-- Match Card 3 -->
+                            <div class="lb-match-card">
+                                <div class="lb-card-header">
+                                    <div class="lb-league-info">
+                                        <i class="fa-solid fa-crosshairs lb-league-icon" style="color: var(--accent-cyan);"></i>
+                                        <span>PGL Major · CS2</span>
+                                    </div>
+                                    <span class="lb-live-badge">LIVE</span>
+                                </div>
+                                <div class="lb-teams">
+                                    <div class="lb-team-row">
+                                        <div class="lb-team-left">
+                                            <span class="lb-team-avatar" style="background: var(--accent-pink);">F</span>
+                                            <span class="lb-team-name">FaZe Clan</span>
+                                        </div>
+                                        <span class="lb-team-score lb-winning">13</span>
+                                    </div>
+                                    <div class="lb-team-row">
+                                        <div class="lb-team-left">
+                                            <span class="lb-team-avatar" style="background: var(--accent-cyan);">V</span>
+                                            <span class="lb-team-name">Team Vitality</span>
+                                        </div>
+                                        <span class="lb-team-score">9</span>
+                                    </div>
+                                </div>
+                                <div class="lb-match-meta">Map 2 · Round 22</div>
+                                <div class="lb-odds-row">
+                                    <button class="lb-odds-btn odds-bet-btn" data-team="FaZe Clan" data-match="FaZe vs Vitality" data-odds="1.45">
+                                        <span class="lb-odds-label">1</span>
+                                        <span class="lb-odds-val">1.45</span>
+                                    </button>
+                                    <button class="lb-odds-btn odds-bet-btn" data-team="Team Vitality" data-match="FaZe vs Vitality" data-odds="2.65">
+                                        <span class="lb-odds-label">2</span>
+                                        <span class="lb-odds-val">2.65</span>
+                                    </button>
+                                </div>
+                            </div>
+
+                            <!-- Discover More CTA Card -->
+                            <div class="lb-discover-card">
+                                <div class="lb-discover-inner">
+                                    <i class="fa-solid fa-compass lb-discover-icon"></i>
+                                    <h4 class="lb-discover-title">Discover More Bets</h4>
+                                    <p class="lb-discover-desc">Explore matches from 20+ leagues and tournaments worldwide.</p>
+                                    <button class="lb-discover-btn">Browse Live Events</button>
+                                </div>
+                            </div>
+                        </div>
+                    </section>
+
+
+                      <section class="casino-type-section">
+                        <div class="section-title-row">
+                            <h3 class="section-title"><i class="fa-solid fa-dice" style="color: var(--accent-cyan);"></i> Casino Type Selection</h3>
+                            <a href="#" class="section-link">Explore All <i class="fa-solid fa-chevron-right"></i></a>
+                        </div>
+
+                        <!-- 4 Vertical Category Cards -->
+                        <div class="casino-type-grid">
+                            <!-- Sports Betting -->
+                            <div class="casino-type-card sports-card">
+                                <div class="ctc-icon-wrap"><i class="fa-solid fa-futbol"></i></div>
+                                <div class="ctc-content">
+                                    <h4 class="ctc-title">Sports Betting</h4>
+                                    <p class="ctc-desc">Football, E-Sports, Basketball & more live markets</p>
+                                    <div class="ctc-stat"><span class="ctc-count">2,400+</span> Live Events</div>
+                                </div>
+                                <a href="#" class="ctc-action-btn">Bet Now</a>
+                            </div>
+                            <!-- Casino & Crash -->
+                            <div class="casino-type-card crash-card">
+                                <div class="ctc-icon-wrap"><i class="fa-solid fa-rocket"></i></div>
+                                <div class="ctc-content">
+                                    <h4 class="ctc-title">Casino & Crash</h4>
+                                    <p class="ctc-desc">High-speed multipliers with real-time cashouts</p>
+                                    <div class="ctc-stat"><span class="ctc-count">50+</span> Crash Games</div>
+                                </div>
+                                <a href="#" class="ctc-action-btn">Play Crash</a>
+                            </div>
+                            <!-- Live Casino -->
+                            <div class="casino-type-card live-card">
+                                <div class="ctc-icon-wrap"><i class="fa-solid fa-users"></i></div>
+                                <div class="ctc-content">
+                                    <h4 class="ctc-title">Live Casino</h4>
+                                    <p class="ctc-desc">Real dealers streaming 24/7 — Roulette, Blackjack & more</p>
+                                    <div class="ctc-stat"><span class="ctc-count">300+</span> Live Tables</div>
+                                </div>
+                                <a href="#" class="ctc-action-btn">Go Live</a>
+                            </div>
+                            <!-- Slots & Table -->
+                            <div class="casino-type-card slots-card">
+                                <div class="ctc-icon-wrap"><i class="fa-solid fa-star"></i></div>
+                                <div class="ctc-content">
+                                    <h4 class="ctc-title">Slots & Table</h4>
+                                    <p class="ctc-desc">Gates of Olympus, Sweet Bonanza & thousands more</p>
+                                    <div class="ctc-stat"><span class="ctc-count">8,000+</span> Slot Games</div>
+                                </div>
+                                <a href="#" class="ctc-action-btn">Browse Slots</a>
+                            </div>
+                        </div>
+
+                        <!-- Sub-categories Icon Row -->
+                        <div class="casino-sub-row">
+                            <div class="sub-cat-card">
+                                <span class="sub-cat-icon">⚡</span>
+                                <span class="sub-cat-name">Instant</span>
+                            </div>
+                            <div class="sub-cat-card">
+                                <span class="sub-cat-icon">🎰</span>
+                                <span class="sub-cat-name">Slot</span>
+                            </div>
+                            <div class="sub-cat-card">
+                                <span class="sub-cat-icon">🎡</span>
+                                <span class="sub-cat-name">Roulette</span>
+                            </div>
+                            <div class="sub-cat-card">
+                                <span class="sub-cat-icon">📺</span>
+                                <span class="sub-cat-name">TV Games</span>
+                            </div>
+                            <div class="sub-cat-card">
+                                <span class="sub-cat-icon">🎱</span>
+                                <span class="sub-cat-name">Bingo</span>
+                            </div>
+                        </div>
+                    </section>
+
+                    <!-- DATA-DENSE LATEST GAMES MATRIX TABLE -->
+                  
+                         <!-- CASINO TYPE SELECTION (Enhanced Verticals) -->
+                  
+
+                  
+
+                 
+                    <!-- CASINO HOT GAMES -->
+                    <section class="hot-games-section bg-white p-2 border-radius-20">
+                        <div class="section-title-row">
+                            <h3 class="section-title">
+                                <i class="fa-solid fa-fire-flame-curved" style="color: var(--accent-pink);"></i>
+                                Hot Games
+                            </h3>
+                            <a href="#" class="section-link">View All <i class="fa-solid fa-chevron-right"></i></a>
+                        </div>
+                        <div class="hot-games-grid">
+                            <!-- Aviator -->
+                            <div class="hot-game-card">
+                                <div class="hgc-img-wrap">
+                                    <img src="img/p7.png" alt="Aviator">
+                                    <!-- <span class="card-glass-badge crash">CRASH</span>
+                                    <span class="card-glass-badge rtp">97.0%</span> -->
+                                    <div class="hgc-overlay">
+                                        <button class="hgc-play-btn"><i class="fa-solid fa-play"></i> Play</button>
+                                        
+                                    </div>
+                                </div>
+                                <div class="hgc-info">
+                                    <div class="hgc-name">Aviator</div>
+                                    <div class="hgc-provider">Spribe</div>
+                                </div>
+                            </div>
+                            <!-- Lucky 6 -->
+                            <div class="hot-game-card">
+                                <div class="hgc-img-wrap">
+                                    <img src="img/p8.png" alt="Lucky 6">
+                                    <!-- <span class="card-glass-badge hot">HOT</span>
+                                    <span class="card-glass-badge rtp">96.5%</span> -->
+                                    <div class="hgc-overlay">
+                                        <button class="hgc-play-btn"><i class="fa-solid fa-play"></i> Play</button>
+                                        
+                                    </div>
+                                </div>
+                                <div class="hgc-info">
+                                    <div class="hgc-name">Lucky 6</div>
+                                    <div class="hgc-provider">Evolution</div>
+                                </div>
+                            </div>
+                            <!-- Sweet Bonanza -->
+                            <div class="hot-game-card">
+                                <div class="hgc-img-wrap">
+                                    <img src="img/p3.png" alt="Sweet Bonanza">
+                                    <!-- <span class="card-glass-badge promo">PROMO</span>
+                                    <span class="card-glass-badge rtp">96.6%</span> -->
+                                    <div class="hgc-overlay">
+                                        <button class="hgc-play-btn"><i class="fa-solid fa-play"></i> Play</button>
+                                        
+                                    </div>
+                                </div>
+                                <div class="hgc-info">
+                                    <div class="hgc-name">Sweet Bonanza</div>
+                                    <div class="hgc-provider">Pragmatic Play</div>
+                                </div>
+                            </div>
+                            <!-- Gates of Olympus -->
+                            <div class="hot-game-card">
+                                <div class="hgc-img-wrap">
+                                    <img src="img/p1.png" alt="Gates of Olympus">
+                                    <!-- <span class="card-glass-badge new">NEW</span>
+                                    <span class="card-glass-badge rtp">96.5%</span> -->
+                                    <div class="hgc-overlay">
+                                        <button class="hgc-play-btn"><i class="fa-solid fa-play"></i> Play</button>
+                                        
+                                    </div>
+                                </div>
+                                <div class="hgc-info">
+                                    <div class="hgc-name">Gates of Olympus</div>
+                                    <div class="hgc-provider">Pragmatic Play</div>
+                                </div>
+                            </div>
+                            <!-- Mines -->
+                            <div class="hot-game-card">
+                                <div class="hgc-img-wrap">
+                                    <img src="img/p.png" alt="Mines">
+                                    <!-- <span class="card-glass-badge mines">MINES</span>
+                                    <span class="card-glass-badge rtp">98.2%</span> -->
+                                    <div class="hgc-overlay">
+                                        <button class="hgc-play-btn"><i class="fa-solid fa-play"></i> Play</button>
+                                        
+                                    </div>
+                                </div>
+                                <div class="hgc-info">
+                                    <div class="hgc-name">Mines</div>
+                                    <div class="hgc-provider">Provably Fair</div>
+                                </div>
+                            </div>
+                            <!-- Dragon's Fire -->
+                            <div class="hot-game-card">
+                                <div class="hgc-img-wrap">
+                                    <img src="img/p4.png" alt="Dragon's Fire">
+                                    <!-- <span class="card-glass-badge classic">SLOT</span>
+                                    <span class="card-glass-badge rtp">95.8%</span> -->
+                                    <div class="hgc-overlay">
+                                        <button class="hgc-play-btn"><i class="fa-solid fa-play"></i> Play</button>
+                                        
+                                    </div>
+                                </div>
+                                <div class="hgc-info">
+                                    <div class="hgc-name">Dragon's Fire</div>
+                                    <div class="hgc-provider">Red Tiger</div>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- View More Button -->
+                        <div class="hot-games-footer">
+                            <button class="hg-view-more-btn">
+                                <i class="fa-solid fa-grid-2"></i> View More Games
+                            </button>
+                        </div>
+                    </section>
+
+                    <!-- LIVE EVENTS GRID -->
+                 
+                    <!-- TOP TRENDS -->
+                    <section class="top-trends-section">
+                        <div class="section-title-row">
+                            <h3 class="section-title"><i class="fa-solid fa-arrow-trend-up" style="color: var(--accent-cyan);"></i> Top Trends & Insights</h3>
+                        </div>
+                        <div class="row g-3">
+                            <div class="col-12 col-md-4">
+                                <div class="sub-cat-card" style="align-items: flex-start; text-align: left; padding: 20px;">
+                                    <span class="card-badge" style="background-color: var(--accent-cyan); color: var(--primary);">Trending #1</span>
+                                    <h5 style="font-size: 14px; font-weight: 800; margin-top: 8px;">Crash multiplier boom!</h5>
+                                    <p style="font-size: 11px; color: var(--text-secondary); margin-top: 4px; line-height: 1.4;">Aviator hit a massive 12,450x multiplier payout today at 14:02 UTC.</p>
+                                </div>
+                            </div>
+                            <div class="col-12 col-md-4">
+                                <div class="sub-cat-card" style="align-items: flex-start; text-align: left; padding: 20px;">
+                                    <span class="card-badge" style="background-color: var(--accent-pink);">Mega Jackpot</span>
+                                    <h5 style="font-size: 14px; font-weight: 800; margin-top: 8px;">Weekly Drops Active</h5>
+                                    <p style="font-size: 11px; color: var(--text-secondary); margin-top: 4px; line-height: 1.4;">Over $1,200,000 in weekly drop rewards are active right now on Slots.</p>
+                                </div>
+                            </div>
+                            <div class="col-12 col-md-4">
+                                <div class="sub-cat-card" style="align-items: flex-start; text-align: left; padding: 20px;">
+                                    <span class="card-badge" style="background-color: var(--primary); color: white;">Fairness API</span>
+                                    <h5 style="font-size: 14px; font-weight: 800; margin-top: 8px;">Solana Supernetwork</h5>
+                                    <p style="font-size: 11px; color: var(--text-secondary); margin-top: 4px; line-height: 1.4;">Instantly deposit/withdrawal with zero fees using our new Solana integrations.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </section>
+
+                    <!-- PROMOTIONS & OFFERS -->
+                    <section class="promotions-section">
+                        <div class="section-title-row">
+                            <h3 class="section-title"><i class="fa-solid fa-gift" style="color: var(--accent-pink);"></i> Promotions & Offers</h3>
+                        </div>
+                        <div class="swiper promo-swiper">
+                            <div class="swiper-wrapper">
+                                <!-- Slide 1: Mega Jackpot -->
+                                <div class="swiper-slide">
+                                    <div class="promo-card">
+                                        <div class="promo-info">
+                                            <h4 class="promo-title">Mega Jackpot</h4>
+                                            <p class="promo-desc">Spin any slots to stand a chance to win the weekly prize pool.</p>
+                                            <a href="#" class="promo-cta">Spin & Win <i class="fa-solid fa-chevron-right"></i></a>
+                                        </div>
+                                        <img src="img/promo_wheel.png" class="promo-thumbnail" alt="Mega Jackpot">
+                                    </div>
+                                </div>
+                                <!-- Slide 2: Daily Bonus -->
+                                <div class="swiper-slide">
+                                    <div class="promo-card">
+                                        <div class="promo-info">
+                                            <h4 class="promo-title">Daily Bonus</h4>
+                                            <p class="promo-desc">Claim free credits and spin wheel multipliers every single day.</p>
+                                            <a href="#" class="promo-cta">Claim Now <i class="fa-solid fa-chevron-right"></i></a>
+                                        </div>
+                                        <img src="img/promo_gift.png" class="promo-thumbnail" alt="Daily Bonus">
+                                    </div>
+                                </div>
+                                <!-- Slide 3: VIP Rewards -->
+                                <div class="swiper-slide">
+                                    <div class="promo-card">
+                                        <div class="promo-info">
+                                            <h4 class="promo-title">VIP Rewards</h4>
+                                            <p class="promo-desc">Level up to unlock cashbacks, private VIP hostesses, and event invites.</p>
+                                            <a href="#" class="promo-cta">VIP Club <i class="fa-solid fa-chevron-right"></i></a>
+                                        </div>
+                                        <img src="img/promo_vip.png" class="promo-thumbnail" alt="VIP Rewards">
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </section>
+
+                    <!-- ALL GAMES GRID -->
+                    <section class="all-games-section bg-white p-2 border-radius-20">
+                        <div class="section-title-row">
+                            <h3 class="section-title"><i class="fa-solid fa-grip" style="color: var(--primary);"></i> Quick All Games Lobby</h3>
+                        </div>
+                        <div class="all-games-grid">
+                            <div class="game-cover-card">
+                                <div class="cover-img-wrapper"><img src="img/slot_sweet_bonanza.png" alt="Sweet Bonanza"></div>
+                                <div class="cover-info"><div class="cover-title">Sweet Bonanza</div></div>
+                            </div>
+                            <div class="game-cover-card">
+                                <div class="cover-img-wrapper"><img src="img/slot_olympus.png" alt="Gates of Olympus"></div>
+                                <div class="cover-info"><div class="cover-title">Gates of Olympus</div></div>
+                            </div>
+                            <div class="game-cover-card">
+                                <div class="cover-img-wrapper"><img src="img/slot_sugar_rush.png" alt="Sugar Rush"></div>
+                                <div class="cover-info"><div class="cover-title">Sugar Rush</div></div>
+                            </div>
+                            <div class="game-cover-card">
+                                <div class="cover-img-wrapper"><img src="img/slot_aztec.png" alt="Aztec Gold"></div>
+                                <div class="cover-info"><div class="cover-title">Aztec Gold</div></div>
+                            </div>
+                            <div class="game-cover-card">
+                                <div class="cover-img-wrapper"><img src="img/slot_dragon.png" alt="Dragon's Fire"></div>
+                                <div class="cover-info"><div class="cover-title">Dragon's Fire</div></div>
+                            </div>
+                            <div class="game-cover-card">
+                                <div class="cover-img-wrapper"><img src="img/slot_fruit.png" alt="Fruit Slots"></div>
+                                <div class="cover-info"><div class="cover-title">Fruit Slots</div></div>
+                            </div>
+                        </div>
+                    </section>
+
+                    <!-- LOYALTY FEATURE SHOWCASE (3-Columns) -->
+                    <section class="loyalty-showcase-section">
+                        <div class="section-title-row">
+                            <h3 class="section-title"><i class="fa-solid fa-medal" style="color: var(--accent-pink);"></i> Platform loyalty & Features</h3>
+                        </div>
+                        <div class="loyalty-showcase-row">
+                            <div class="loyalty-card">
+                                <div class="loyalty-icon-box"><i class="fa-solid fa-trophy"></i></div>
+                                <h4 class="loyalty-title">Exclusive Tournaments</h4>
+                                <p class="loyalty-desc">Compete in private sports leagues and casino matches with large pool payouts.</p>
+                            </div>
+                            <div class="loyalty-card">
+                                <div class="loyalty-icon-box"><i class="fa-solid fa-handshake"></i></div>
+                                <h4 class="loyalty-title">Loyalty Model</h4>
+                                <p class="loyalty-desc">Get rewarded for every single bet placed. High loyalty ranks grant 20% weekly rakebacks.</p>
+                            </div>
+                            <div class="loyalty-card">
+                                <div class="loyalty-icon-box"><i class="fa-solid fa-chart-line"></i></div>
+                                <h4 class="loyalty-title">Levelling Scheme</h4>
+                                <p class="loyalty-desc">Climb from Bronze to Diamond tier. Unlock chest spins, VIP avatar borders, and private managers.</p>
+                            </div>
+                        </div>
+                    </section>
+
+                    <!-- MAIN BONUS CTA BANNER -->
+                    <section class="main-bonus-banner-section">
+                        <div class="main-bonus-banner">
+                            <img src="img/bonus_banner_bg.png" class="bonus-banner-bg" alt="Banner BG">
+                            <div class="bonus-content">
+                                <span class="bonus-badge">Limited Time Offer</span>
+                                <h2 class="bonus-title">100% Bonus Up To Win More Gifts</h2>
+                                <p class="bonus-desc">Register a new account today, make your first deposit and get match balance up to $300 + 30 free spins.</p>
+                                <button class="bonus-register-btn">Register Now</button>
+                            </div>
+                        </div>
+                    </section>
+
+                    <!-- LIVE GAMES (Live Dealer streams) -->
+                 
+
+                    <!-- PROVIDER FILTERING -->
+                    <section class="provider-filtering-section">
+                        <div class="section-title-row">
+                            <h3 class="section-title"><i class="fa-solid fa-code" style="color: var(--primary);"></i> Filter Games By Provider</h3>
+                        </div>
+                        <div class="provider-logo-grid">
+                            <div class="provider-logo-slot">PRAGMATIC PLAY</div>
+                            <div class="provider-logo-slot">EVOLUTION</div>
+                            <div class="provider-logo-slot">SPRIBE</div>
+                            <div class="provider-logo-slot">EZUGI</div>
+                            <div class="provider-logo-slot">HACKSAW</div>
+                            <div class="provider-logo-slot">BGAMING</div>
+                        </div>
+                    </section>
+
+                    <!-- LATEST ACTIVITY / BETS TICKER -->
+                    <section class="bets-ticker-section">
+                        <div class="activity-ticker-container">
+                            <div class="activity-tabs">
+                                <button class="activity-tab-btn active" id="winner-tab">Top Winners</button>
+                                <button class="activity-tab-btn" id="bet-tab">Latest Bets</button>
+                            </div>
+                            
+                            <div class="activity-list-header">
+                                <span>Player / Game</span>
+                                <span>Bet Value</span>
+                                <span id="value-header-label" style="text-align: right;">Payout</span>
+                            </div>
+                            
+                            <div class="activity-list" id="activity-ticker-list">
+                                <!-- Streamed elements render here via main.js -->
+                            </div>
+                        </div>
+                    </section>
+
+                    <!-- POPULAR GAME CHARACTER RENDERS ROW -->
+                    <section class="popular-game-characters-section">
+                        <div class="section-title-row">
+                            <h3 class="section-title"><i class="fa-solid fa-star" style="color: var(--accent-pink);"></i> Featured Characters</h3>
+                        </div>
+                        <div class="popular-game-cards-row">
+                            <!-- Zeus -->
+                            <div class="character-render-card zeus">
+                                <img src="img/zeus_char.png" class="char-card-graphic" alt="Zeus">
+                                <div class="char-card-content">
+                                    <span class="char-badge">DIVINE GOD</span>
+                                    <h4 class="char-title">Zeus</h4>
+                                    <p class="char-sub">Harness the thunderous power of Olympus and unlock multiplier lightning bolts up to 500x.</p>
+                                    <button class="char-btn">Play Gates of Olympus</button>
+                                </div>
+                            </div>
+                            <!-- Explorer -->
+                            <div class="character-render-card adventurer">
+                                <img src="img/adventurer_char.png" class="char-card-graphic" alt="Rich Wilde">
+                                <div class="char-card-content">
+                                    <span class="char-badge">LEGEND EXPLORER</span>
+                                    <h4 class="char-title">Rich Wilde</h4>
+                                    <p class="char-sub">Venture deep into Ancient Egypt's tombs to discover hidden sarcophagi and expanding book symbols.</p>
+                                    <button class="char-btn">Play Book of Dead</button>
+                                </div>
+                            </div>
+                        </div>
+                    </section>
+
+                    <!-- PAYMENT & SECURITY BADGES -->
+                    <section class="payment-security-badges">
+                        <div class="badges-container">
+                            <div class="badge-icons-row">
+                                <i class="fa-brands fa-cc-visa badge-icon" title="Visa"></i>
+                                <i class="fa-brands fa-cc-mastercard badge-icon" title="Mastercard"></i>
+                                <i class="fa-brands fa-bitcoin badge-icon" title="Bitcoin Crypto"></i>
+                                <i class="fa-brands fa-ethereum badge-icon" title="Ethereum Crypto"></i>
+                                <i class="fa-brands fa-cc-paypal badge-icon" title="Paypal"></i>
+                                <i class="fa-brands fa-apple-pay badge-icon" title="Apple Pay"></i>
+                            </div>
+                            <div style="font-size: 11px; font-weight: 700; color: var(--text-secondary);">
+                                <i class="fa-solid fa-shield-halved"></i> SSL Encrypted & Secure
+                            </div>
+                        </div>
+                    </section>
+
+                    <!-- FOOTER BRAND BLOCK & DISCLAIMER -->
+                    <footer class="footer-brand-section">
+                        <div>
+                            <div class="brand-logo" style="color: var(--primary); margin-bottom: 12px;">
+                                <i class="fa-solid fa-gamepad"></i> SPORTS<span>BET</span>
+                            </div>
+                            <p class="footer-disclaimer">
+                                Disclaimer: SPORTSBET is a licensed gaming and sportsbook portal operating under regulatory jurisdictions. Gambling involves risk. Please gamble responsibly (18+). Our games utilize Provably Fair algorithms to ensure transparency and random cryptographic outputs.
+                            </p>
+                        </div>
+                        <div class="footer-socials">
+                            <a href="#" class="social-icon-btn"><i class="fa-brands fa-discord"></i></a>
+                            <a href="#" class="social-icon-btn"><i class="fa-brands fa-telegram"></i></a>
+                            <a href="#" class="social-icon-btn"><i class="fa-brands fa-twitter"></i></a>
+                            <a href="#" class="social-icon-btn"><i class="fa-brands fa-twitch"></i></a>
+                        </div>
+                    </footer>
+
+                    <!-- FOOTER PARTNER BAR -->
+                    <section class="footer-partner-bar-section">
+                        <div class="footer-partner-bar">
+                            <span class="partner-logo">SPRIBE GAMES</span>
+                            <span class="partner-logo">EVOLUTION STREAMING</span>
+                            <span class="partner-logo">EZUGI LIVE</span>
+                            <span class="partner-logo">PRAGMATIC PLAY</span>
+                            <span class="partner-logo">NETENT LABS</span>
+                            <span class="partner-logo">HACKSAW ARCHITECTURE</span>
+                        </div>
+                    </section>
+                    </div>
+                </main>
+
+                <!-- ==========================================
+                     RIGHT SIDEBAR (Widgets & Interaction)
+                     ========================================== -->
+                <aside class="right-sidebar">
+                    
+                    <!-- Bet Slip / Bet History Panel -->
+                    <div class="betslip-widget">
+                        <div class="widget-title">
+                            <i class="fa-solid fa-ticket" style="color: var(--accent-pink);"></i> Bet Slip Center
+                        </div>
+                        <div class="widget-tabs">
+                            <button class="w-tab-btn active">Bet Slip</button>
+                            <button class="w-tab-btn">Bet History</button>
+                        </div>
+                        
+                        <div id="betslip-wager">
+                            <!-- Bet slip active wagers container -->
+                            <div class="betslip-active-wager">
+                                <button class="wager-remove-btn" id="remove-wager">✕</button>
+                                <div class="wager-match" id="wager-match">FaZe Clan vs Vitality</div>
+                                <div style="display: flex; justify-content: space-between; align-items: center; margin-top: 4px;">
+                                    <span class="wager-pick" id="wager-pick">FaZe Clan</span>
+                                    <span class="wager-odds" id="wager-odds">1.45</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Active bet slip inputs and summary -->
+                        <div id="betslip-content">
+                            <div class="betslip-inputs">
+                                <div class="stake-input-wrapper">
+                                    <span class="stake-label">Stake Amount</span>
+                                    <input type="number" class="stake-input" id="stake-input" value="100" min="1">
+                                </div>
+                            </div>
+                            
+                            <div class="betslip-summary">
+                                <div class="summary-row">
+                                    <span>Total Odds</span>
+                                    <span id="summary-total-odds" style="font-weight: 700;">1.45</span>
+                                </div>
+                                <div class="summary-row total">
+                                    <span>Est. Return</span>
+                                    <span id="est-return">$145.00</span>
+                                </div>
+                            </div>
+                            
+                            <button class="place-bet-btn" id="place-bet-btn">Place Wager</button>
+                        </div>
+
+                        <!-- Empty state when no wagers are selected -->
+                        <div class="betslip-empty-state" id="betslip-empty" style="display: none;">
+                            <i class="fa-solid fa-receipt" style="font-size: 2rem; color: var(--border-color); margin-bottom: 10px; display: block;"></i>
+                            Select odds from live events to place wagers.
+                        </div>
+                    </div>
+
+                    
+
+                    <!-- E-Sport News Widget -->
+                    <div class="news-widget">
+                        <div class="widget-title">
+                            <i class="fa-regular fa-newspaper" style="color: var(--primary);"></i> E-Sport News
+                        </div>
+                        <div class="news-list">
+                            <!-- News Item 1 -->
+                            <a href="#" class="news-item">
+                                <img src="img/fortnite_banner.png" class="news-thumb" alt="News Fortnite">
+                                <div class="news-content">
+                                    <h4 class="news-headline">Fortnite patch notes 29.10 updates live balance</h4>
+                                    <span class="news-meta">2 hours ago • Esports</span>
+                                </div>
+                            </a>
+                            <!-- News Item 2 -->
+                            <a href="#" class="news-item">
+                                <img src="img/lucky6_banner.png" class="news-thumb" alt="News Lucky 6">
+                                <div class="news-content">
+                                    <h4 class="news-headline">CS2 Majors: Navi secures direct Grand Finals invite</h4>
+                                    <span class="news-meta">4 hours ago • CS2</span>
+                                </div>
+                            </a>
+                            <!-- News Item 3 -->
+                            <a href="#" class="news-item">
+                                <img src="img/slot_sweet_bonanza.png" class="news-thumb" alt="News Sweet Bonanza">
+                                <div class="news-content">
+                                    <h4 class="news-headline">Casino drop prizes double values for Spring events</h4>
+                                    <span class="news-meta">1 day ago • Casino</span>
+                                </div>
+                            </a>
+                        </div>
+                    </div>
+
+                </aside>
+
+            </div>
+        </div>
+
+    </div>
+
+    <!-- Scripts: Swiper, Chart.js, Lenis Smooth Scroll, Custom Logic -->
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script src="https://unpkg.com/lenis@1.1.13/dist/lenis.min.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>
